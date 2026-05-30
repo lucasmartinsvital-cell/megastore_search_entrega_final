@@ -1,0 +1,36 @@
+EXEMPLO DE EXECUCAO DO SISTEMA
+
+Comando:
+cargo run
+
+Menu exibido:
+
+=== Sistema de Busca MegaStore ===
+1 - Listar todos os produtos
+2 - Buscar por nome
+3 - Buscar por marca
+4 - Buscar por categoria
+0 - Sair
+
+Exemplo 1:
+Opcao: 2
+Busca por nome: Notebook
+
+Resultado esperado:
+ID: 1 | Nome: Notebook | Marca: Dell | Categoria: Eletronicos | Preco: R$ 3500.00
+ID: 2 | Nome: Notebook | Marca: Lenovo | Categoria: Eletronicos | Preco: R$ 2800.00
+
+Exemplo 2:
+Opcao: 3
+Busca por marca: Nike
+
+Resultado esperado:
+ID: 4 | Nome: Camiseta | Marca: Nike | Categoria: Vestuario | Preco: R$ 120.00
+ID: 5 | Nome: Tenis | Marca: Nike | Categoria: Vestuario | Preco: R$ 399.90
+
+Exemplo 3:
+Comando:
+cargo test
+
+Resultado esperado:
+4 testes executados com sucesso.
